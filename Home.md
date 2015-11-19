@@ -1,0 +1,14 @@
+Welcome to the Spectral wiki!
+
+For now we'll use the wiki to organize the overall plan of attack, and informal explanations of the ideas involved, links, etc. *Specific tasks should be made issues*.
+
+We want to formalize some [spectral sequences](http://ncatlab.org/nlab/show/spectral%20sequence), in particular the [Serre spectral sequence](http://ncatlab.org/nlab/show/Serre+spectral+sequence).
+
+We get a spectral sequence from an [exact couple](http://ncatlab.org/nlab/show/exact+couple). Sometimes, we can get an exact couple from a [filtered complex](http://ncatlab.org/nlab/show/spectral+sequence+of+a+filtered+complex), and we even get two of these when we have a [double complex](http://ncatlab.org/nlab/show/spectral+sequence+of+a+double+complex).
+
+In HoTT, Mike has described how to get spectral sequences (via exact couples) in two blog posts:
+
++ [What is a Spectral Sequence?](https://golem.ph.utexas.edu/category/2013/08/what_is_a_spectral_sequence.html)
++ [Spectral Sequences](http://homotopytypetheory.org/2013/08/08/spectral-sequences/)
+
+Spectral sequence can accommodate a lot of algebraic structure. On the one hand, we can start with an exact couple in any abelian category. On the other hand, we have concrete abelian groups with extra structure: grading, module over a ring, algebra structure, etc.
