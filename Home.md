@@ -12,3 +12,7 @@ In HoTT, Mike has described how to get spectral sequences (via exact couples) in
 + [Spectral Sequences](http://homotopytypetheory.org/2013/08/08/spectral-sequences/)
 
 Spectral sequence can accommodate a lot of algebraic structure. On the one hand, we can start with an exact couple in any abelian category. On the other hand, we have concrete abelian groups with extra structure: grading, module over a ring, algebra structure, etc.
+
+## Who is doing what:
++ Jeremy: commutative algebra
++ You:
