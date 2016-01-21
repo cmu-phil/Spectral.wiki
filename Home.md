@@ -15,4 +15,5 @@ Spectral sequence can accommodate a lot of algebraic structure. On the one hand,
 
 #### Who is doing what:
 + Jeremy: homological algebra
++ Ulrik, Clive and Steve: Book, Chapter 8
 + You:
