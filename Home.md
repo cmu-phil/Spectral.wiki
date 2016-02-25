@@ -11,6 +11,8 @@ In HoTT, Mike has described how to get spectral sequences (via exact couples) in
 + [What is a Spectral Sequence?](https://golem.ph.utexas.edu/category/2013/08/what_is_a_spectral_sequence.html)
 + [Spectral Sequences](http://homotopytypetheory.org/2013/08/08/spectral-sequences/)
 
+Related constructions are described in Rognes' notes on [The Adams Spectral Sequence](http://folk.uio.no/rognes/papers/notes.050612.pdf) and in VII.7 of Goerss-Jardine's “Simplicial homotopy theory” (later in the “Modern Birkhäuser Classics”-version it became section IV.2).
+
 Spectral sequence can accommodate a lot of algebraic structure. On the one hand, we can start with an exact couple in any abelian category. On the other hand, we have concrete abelian groups with extra structure: grading, module over a ring, algebra structure, etc.
 #### Rough dependency graph
 
