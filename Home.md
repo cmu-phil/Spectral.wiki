@@ -10,6 +10,7 @@ In HoTT, Mike has described how to get spectral sequences (via exact couples) in
 
 + [What is a Spectral Sequence?](https://golem.ph.utexas.edu/category/2013/08/what_is_a_spectral_sequence.html)
 + [Spectral Sequences](http://homotopytypetheory.org/2013/08/08/spectral-sequences/)
++ [Spectral sequences in HoTT](https://ncatlab.org/homotopytypetheory/show/spectral+sequences) (this is a consolidated version the above two that includes images missing from the second one.)
 
 Related constructions are described in Rognes' notes on [The Adams Spectral Sequence](http://folk.uio.no/rognes/papers/notes.050612.pdf) and in VII.7 of Goerss-Jardine's “Simplicial homotopy theory” (later in the “Modern Birkhäuser Classics”-version it became section IV.2).
 
