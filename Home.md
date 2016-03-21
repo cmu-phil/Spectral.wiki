@@ -25,6 +25,7 @@ We'll improve this as we learn how things hang together:
 + Clive and Steve: Book, Chapter 8
 + Ulrik: Hopf fibrations (section 8.5)
 + Floris: LES for a fibration
++ Egbert: Exact couples
 + ? : Spectra and spectrification
 + ? (Floris or Ulrik): Truncated 2-quotients (thus Rezk completion, K(G,1), …)
 + You:
