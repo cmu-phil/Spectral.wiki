@@ -21,7 +21,7 @@ We'll improve this as we learn how things hang together:
 ![dependency graph](https://github.com/cmu-phil/Spectral/blob/master/Notes/dependency_graph.jpg)
 
 Here's a rough sketch of where stand as of 9/2016:
-![SStodo9_2016](https://github.com/cmu-phil/Spectral/blob/master/Notes/SStodo_2016.jpg)
+![to do 9/2016](https://github.com/cmu-phil/Spectral/blob/master/Notes/SStodo2016.jpg)
 
 
 #### Who is doing what:
