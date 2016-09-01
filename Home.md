@@ -21,8 +21,11 @@ We'll improve this as we learn how things hang together:
 ![dependency graph](https://github.com/cmu-phil/Spectral/blob/master/Notes/dependency_graph.jpg)
 
 Here's a rough sketch of where stand as of 9/2016:
-![to do 9/2016](https://github.com/cmu-phil/Spectral/blob/master/Notes/SStodo2016.jpg)
-
+ - LES of pi's of a ptd map. (check)
+ - same for a map of spectra
+ - exact couple from iterated sequence of maps of spectra
+ - SS of an exact couple
+ - iterated map of spectra corresponding to Serre SS.
 
 #### Who is doing what:
 + Jeremy: homological algebra
